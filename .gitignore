@@ -1,0 +1,45 @@
+# ===== Node.js =====
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+
+# ===== Environment files =====
+.env
+.env.*
+!.env.example
+
+# ===== Build / Output =====
+dist/
+build/
+out/
+target/
+
+# ===== Logs =====
+logs/
+*.log
+
+# ===== OS Files =====
+.DS_Store
+Thumbs.db
+
+# ===== IDE / Editors =====
+.vscode/
+.idea/
+*.swp
+
+# ===== Java =====
+*.class
+*.jar
+*.war
+
+# ===== Python =====
+__pycache__/
+*.pyc
+
+# ===== Misc =====
+coverage/
+.cache/
+temp/
+tmp/
